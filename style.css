@@ -278,7 +278,7 @@ blockquote {
   background: var(--parchment-dark);
   border-left: 8px solid var(--gold);
 }
-pre, code { font-family: "Courier New", Courier, monospace; background: #2b1d10; color: var(--parchment); }
+pre, code { font-family: "Courier New", Courier, monospace; background: #6210cc; color: var(--parchment); }
 code { padding: 0 .3rem; }
 pre { padding: 1rem; overflow-x: auto; border: 3px solid #000; }
 pre code { padding: 0; }
