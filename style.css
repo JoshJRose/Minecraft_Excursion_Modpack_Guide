@@ -41,8 +41,8 @@
   --dragonfruit: #ff2e9a;
   --electric-royal: #3f00d3;
   /* Derived shades (not in the base swatch) needed for bevels/depth/contrast */
-  --electric-royal-light: #4a5fd6;
-  --ink-void: #140b0a;
+  --electric-royal-light: #3f86f1;
+  --ink-void: #0e0b1a;
 
   --parchment: var(--ash-grey-2);
   --parchment-dark: var(--ash-grey);
@@ -185,7 +185,7 @@ h3 {
   z-index: 1;
   display: block;
   font-family: var(--font-title);
-  font-size: clamp(2.5rem, 10vw, 8rem);
+  font-size: clamp(3.5rem, 14vw, 10rem);
   font-weight: normal;
   letter-spacing: .02em;
   text-transform: none;
@@ -243,7 +243,7 @@ main { max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
   scroll-margin-top: 4.5rem;
   margin-bottom: 2rem;
   padding: 1.5rem 1.75rem;
-  background: linear-gradient(135deg, var(--parchment-dark) 100%, var(--gold) 100%);
+  background: linear-gradient(135deg, var(--parchment-dark) 0%, var(--gold) 100%);
   border: var(--border) solid var(--ink);
   box-shadow: inset 0 0 0 4px var(--parchment-dark), 8px 8px 0 rgba(0,0,0,.45);
 }
@@ -359,10 +359,10 @@ pre code { padding: 0; }
 .site-footer a { color: var(--gold); }
 
 .section-ornament {
-  margin-top: 1.5rem;
+  margin: 2.5rem;
   text-align: center;
   font-family: var(--font-ornament);
-  font-size: clamp(2.75rem, 7vw, 6rem);
+  font-size: clamp(4rem, 10vw, 8rem);
   line-height: 1;
   color: var(--wood-light);
   user-select: none;
