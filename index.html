@@ -7,8 +7,10 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="glyph-field" aria-hidden="true"></div>
+
   <header class="site-header">
-    <h1>Excursion Modpack Guide</h1>
+    <h1><span class="title-main">Excursion</span><span class="title-sub">Modpack Guide</span></h1>
     <p class="tagline">A traveller's handbook for your journey</p>
   </header>
 
@@ -16,7 +18,9 @@
   <nav class="bookmarks" aria-label="Bookmarks">
     <a href="#overview">Overview</a>
     <a href="#install">Installation</a>
-    <a href="#features">Features</a>
+    <a href="#quality-of-life">Quality of Life</a>
+    <a href="#quick-start">Quick Start</a>
+    <a href="#mods">Mods</a>
     <a href="#gallery">Gallery</a>
     <a href="#links">Links</a>
   </nav>
@@ -24,30 +28,144 @@
   <main>
     <section id="overview" class="panel">
       <h2>Overview</h2>
-      <!-- Markdown-style info block: write your text here -->
-      <p>Welcome, adventurer! Describe your modpack here: Minecraft version, mod loader, and what makes it special.</p>
+      <p class="todo-note">Write an introduction to the modpack here &mdash; what it's about, the tone/theme, and what makes it special.</p>
       <ul>
-        <li>Minecraft version: <strong>1.xx.x</strong></li>
-        <li>Mod loader: <strong>Forge / Fabric / NeoForge</strong></li>
-        <li>Recommended RAM: <strong>6 GB</strong></li>
+        <li>Minecraft version: <strong class="todo-inline">fill in</strong></li>
+        <li>Mod loader: <strong class="todo-inline">fill in</strong></li>
+        <li>Recommended RAM: <strong class="todo-inline">fill in</strong></li>
       </ul>
+      <div class="section-ornament" aria-hidden="true">o</div>
     </section>
 
     <section id="install" class="panel">
       <h2>Installation</h2>
-      <ol>
-        <li>Download the launcher of your choice.</li>
-        <li>Import the modpack.</li>
-        <li>Allocate memory and press Play.</li>
-      </ol>
-      <blockquote>Tip: Replace this text with helpful notes or warnings.</blockquote>
-      <pre><code>Example command or config snippet</code></pre>
+      <div class="server-info">
+        <p><strong>CurseForge Import Code:</strong> <a href="https://www.curseforge.com/minecraft/share/l-MtgGh-"><code>l-MtgGh-</code></a></p>
+        <p><strong>Server Address:</strong> <code>51.161.7.245:9035</code></p>
+      </div>
+      <blockquote>Server-side mods are still being trimmed down to make the pack lighter &mdash; expect updates before launch.</blockquote>
+      <p class="todo-note">Write the full install steps here: how to use the CurseForge import code above to install the modpack.</p>
+      <div class="section-ornament" aria-hidden="true">o</div>
     </section>
 
-    <section id="features" class="panel">
-      <h2>Features</h2>
-      <h3>Subheading</h3>
-      <p>Use <em>emphasis</em>, <strong>bold</strong> and <code>inline code</code> as needed.</p>
+    <section id="quality-of-life" class="panel">
+      <h2>Quality of Life Setup</h2>
+      <p class="todo-note">Add your ideal keybind setup, shader/resource pack config, and any guidebooks for learning new content.</p>
+      <div class="section-ornament" aria-hidden="true">o</div>
+    </section>
+
+    <section id="quick-start" class="panel">
+      <h2>Quick Start Guide</h2>
+      <h3>Map</h3>
+      <p class="todo-note">Add quick-start info about reading and using the in-game map here.</p>
+      <h3>Field Guide</h3>
+      <p class="todo-note">Add quick-start info about using the in-game Field Guide book here.</p>
+      <div class="section-ornament" aria-hidden="true">o</div>
+    </section>
+
+    <section id="mods" class="panel">
+      <h2>Mods</h2>
+
+      <h3>Major Gameplay Changing Features</h3>
+      <p class="todo-note">Add a short intro describing the mods that will significantly contrast vanilla Minecraft gameplay.</p>
+
+      <h4>Create</h4>
+      <p>Adds functional mechanical aesthetic building blocks and contraptions driven by rotational power. Learn more on the <a href="https://create.fandom.com/wiki/Create_Mod_Wiki" target="_blank" rel="noopener noreferrer">Create Wiki</a>.</p>
+
+      <h4>Health &amp; Farmer's Delight</h4>
+      <ul>
+        <li><strong>Short Stacks:</strong> Reduces max stack sizes for select items, encouraging inventory management. Learn more on the <a href="https://www.curseforge.com/minecraft/mc-mods/short-stacks" target="_blank" rel="noopener noreferrer">Short Stacks Mod Page</a>.</li>
+        <li>No more hunger! Eating food directly heals you with <a href="https://www.curseforge.com/minecraft/mc-mods/insane-no-hunger" target="_blank" rel="noopener noreferrer">No Hunger</a>.</li>
+        <li>Expands farming and cooking with new crops, rich dishes, and functional kitchen tools like the cutting board and cooking pot. See the <a href="https://github.com/vectorwing/FarmersDelight/wiki" target="_blank" rel="noopener noreferrer">Farmer's Delight Documentation</a> for details.</li>
+      </ul>
+
+      <h4>Iron's Spells &amp; Spellbooks</h4>
+      <p>RPG-style magic system introducing spellbooks, scrolls, armor, crafting resources, and powerful spells across multiple magic schools. Check out the <a href="https://irons-spells-n-spellbooks.wikidex.org/" target="_blank" rel="noopener noreferrer">Iron's Spells &amp; Spellbooks Wiki</a>.</p>
+
+      <h4>Villager Recruits/Workers &amp; Pillager Faction</h4>
+      <ul>
+        <li>Allows recruiting and commanding villager companions/recruits for combat, defense, and automation tasks. Details available on the <a href="https://www.curseforge.com/minecraft/mc-mods/recruits" target="_blank" rel="noopener noreferrer">Recruits Mod Page</a>.</li>
+        <li>Adds worker NPCs that can perform specialized labor and resource harvesting for your settlements. Learn more on the <a href="https://www.curseforge.com/minecraft/mc-mods/workers" target="_blank" rel="noopener noreferrer">Workers Mod Page</a>.</li>
+      </ul>
+
+      <h4>Proximity Chat</h4>
+      <ul>
+        <li><strong>Simple Voice Chat:</strong> Adds proximity-based voice communication directly in-game. View the <a href="https://voicechat.maxhenkel.de/" target="_blank" rel="noopener noreferrer">Simple Voice Chat Wiki</a>.</li>
+        <li><strong>Simple Voice Radio:</strong> Adds handheld radio items for long-distance communication on specific channels. Read the <a href="https://www.curseforge.com/minecraft/mc-mods/simple-voice-radio" target="_blank" rel="noopener noreferrer">Simple Voice Radio Documentation</a>.</li>
+      </ul>
+
+      <h4>World Height Change + Aether</h4>
+      <p>Adds the iconic sky realm dimension featuring new floating islands, unique mobs, dungeons, gear, and boss fights. Visit the <a href="https://aether.wiki.gg/wiki/Aether_Wiki" target="_blank" rel="noopener noreferrer">Aether Wiki</a>.</p>
+
+      <h3>Lots of Vanilla++ Content</h3>
+      <p class="todo-note">Add a short list of other notable featured mods, for the players who care about the details.</p>
+
+      <h4>Worldgen/Structures</h4>
+      <ul>
+        <li><strong>Tectonic:</strong> Alters terrain generation with massive mountain ranges and deep oceans. Check out the <a href="https://www.curseforge.com/minecraft/mc-mods/tectonic" target="_blank" rel="noopener noreferrer">Tectonic Mod Page</a>.</li>
+        <li><strong>Terralith:</strong> Adds nearly 100 new biomes without adding new blocks. Explore the <a href="https://www.curseforge.com/minecraft/mc-mods/terralith" target="_blank" rel="noopener noreferrer">Terralith Mod Page</a>.</li>
+        <li><strong>Oh The Biomes We've Gone:</strong> Overhauls biomes across the Overworld, Nether, and End. Details on the <a href="https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-weve-gone" target="_blank" rel="noopener noreferrer">Oh The Biomes We've Gone Mod Page</a>.</li>
+        <li><strong>Streams - Reflowing:</strong> Introduces flowing rivers with actual current and terrain adaptation. Read more on the <a href="https://www.curseforge.com/minecraft/mc-mods/streams-reflowing" target="_blank" rel="noopener noreferrer">Streams - Reflowing Mod Page</a>.</li>
+        <li><strong>Large Ore Deposits:</strong> Adds rare, massive ore veins across the underground. See the <a href="https://www.curseforge.com/minecraft/mc-mods/large-ore-deposits" target="_blank" rel="noopener noreferrer">Large Ore Deposits Mod Page</a>.</li>
+      </ul>
+
+      <h4>Animals/Monsters/Companions</h4>
+      <ul>
+        <li><strong>Alex's Mobs:</strong> Adds dozens of unique real-world and fictional creatures. Learn more on the <a href="https://www.curseforge.com/minecraft/mc-mods/alexs-mobs" target="_blank" rel="noopener noreferrer">Alex's Mobs Mod Page</a>.</li>
+        <li><strong>Fowlplay:</strong> Expands avian life with various new bird species and behaviors. Check out the <a href="https://www.curseforge.com/minecraft/mc-mods/fowlplay" target="_blank" rel="noopener noreferrer">Fowlplay Mod Page</a>.</li>
+        <li><strong>Oceanic Realms:</strong> Enriches ocean biomes with aquatic creatures, structures, and items. Read the <a href="https://www.curseforge.com/minecraft/mc-mods/oceanic-realms" target="_blank" rel="noopener noreferrer">Oceanic Realms Mod Page</a>.</li>
+        <li><strong>Hybrid Aquatic:</strong> Introduces a wide array of marine life, fish, and underwater mechanics. Visit the <a href="https://www.curseforge.com/minecraft/mc-mods/hybrid-aquatic" target="_blank" rel="noopener noreferrer">Hybrid Aquatic Mod Page</a>.</li>
+        <li><strong>Companions:</strong> Adds friendly pet companions to aid you on your adventures. Details on the <a href="https://www.curseforge.com/minecraft/mc-mods/companions-mod" target="_blank" rel="noopener noreferrer">Companions Mod Page</a>.</li>
+        <li><strong>Rotten Creatures:</strong> Introduces new zombie variants with distinct abilities. Learn more on the <a href="https://www.curseforge.com/minecraft/mc-mods/rotten-creatures" target="_blank" rel="noopener noreferrer">Rotten Creatures Mod Page</a>.</li>
+        <li><strong>NoCubes Sea Dwellers:</strong> Adds hostile and passive sea-dwelling entities. Explore the <a href="https://www.curseforge.com/minecraft/mc-mods/nocubes-sea-dwellers" target="_blank" rel="noopener noreferrer">NoCubes Sea Dwellers Mod Page</a>.</li>
+        <li><strong>Kobolds:</strong> Introduces subterranean kobold mobs with unique trading and mechanics. See the <a href="https://www.curseforge.com/minecraft/mc-mods/kobolds" target="_blank" rel="noopener noreferrer">Kobolds Mod Page</a>.</li>
+        <li><strong>Goblin Traders:</strong> Adds rare underground goblin traders selling unique goods. Check the <a href="https://www.curseforge.com/minecraft/mc-mods/goblin-traders" target="_blank" rel="noopener noreferrer">Goblin Traders Mod Page</a>.</li>
+        <li><strong>King's Monsters:</strong> Adds formidable monster foes to challenge players. Read the <a href="https://www.curseforge.com/minecraft/mc-mods/kings-monsters" target="_blank" rel="noopener noreferrer">King's Monsters Mod Page</a>.</li>
+        <li><strong>Realm RPG: Imps &amp; Demons:</strong> Adds demonic mobs, imps, and dark realm challenges. Visit the <a href="https://www.curseforge.com/minecraft/mc-mods/realm-rpg-imps-demons" target="_blank" rel="noopener noreferrer">Realm RPG: Imps &amp; Demons Mod Page</a>.</li>
+        <li><strong>Millager:</strong> Adds villager-like entities and expanded village interactions. Details on the <a href="https://www.curseforge.com/minecraft/mc-mods/millager" target="_blank" rel="noopener noreferrer">Millager Mod Page</a>.</li>
+        <li><strong>Critters and Companions:</strong> Adds friendly animals like ferrets, otters, and red pandas. Learn more on the <a href="https://www.curseforge.com/minecraft/mc-mods/critters-and-companions" target="_blank" rel="noopener noreferrer">Critters and Companions Mod Page</a>.</li>
+        <li><strong>Dwarf's Tyranny:</strong> Introduces dwarven factions, aggressive units, and underground strongholds. See the <a href="https://www.curseforge.com/minecraft/mc-mods/dwarfs-tyranny" target="_blank" rel="noopener noreferrer">Dwarf's Tyranny Mod Page</a>.</li>
+        <li><strong>Born in Chaos:</strong> Adds terrifying nightmare mobs, bosses, and dark gear. Read the <a href="https://www.curseforge.com/minecraft/mc-mods/born-in-chaos" target="_blank" rel="noopener noreferrer">Born in Chaos Mod Page</a>.</li>
+        <li><strong>Opposing Force:</strong> Introduces military-themed enemy mobs and tactical encounters. Check the <a href="https://www.curseforge.com/minecraft/mc-mods/opposing-force" target="_blank" rel="noopener noreferrer">Opposing Force Mod Page</a>.</li>
+        <li><strong>Darker Depths:</strong> Enhances underground cave biomes with creepy cave creatures. Visit the <a href="https://www.curseforge.com/minecraft/mc-mods/darker-depths" target="_blank" rel="noopener noreferrer">Darker Depths Mod Page</a>.</li>
+        <li><strong>Hedges Bestiary:</strong> Adds unique mythical and wild beasts with custom animations. Learn more on the <a href="https://www.curseforge.com/minecraft/mc-mods/hedges-bestiary" target="_blank" rel="noopener noreferrer">Hedges Bestiary Mod Page</a>.</li>
+        <li><strong>Kaiju Calamity:</strong> Introduces massive kaiju boss monsters that disrupt terrain. Explore the <a href="https://www.curseforge.com/minecraft/mc-mods/kaiju-calamity" target="_blank" rel="noopener noreferrer">Kaiju Calamity Mod Page</a>.</li>
+        <li><strong>Fangs N Claws:</strong> Adds predators and dangerous fauna across wilderness biomes. See the <a href="https://www.curseforge.com/minecraft/mc-mods/fangs-n-claws" target="_blank" rel="noopener noreferrer">Fangs N Claws Mod Page</a>.</li>
+        <li><strong>Saint's Dragons:</strong> Introduces tameable and wild dragons with distinct combat mechanics. Read the <a href="https://www.curseforge.com/minecraft/mc-mods/saints-dragons" target="_blank" rel="noopener noreferrer">Saint's Dragons Mod Page</a>.</li>
+        <li><strong>Skarrier Mobs:</strong> Adds terrifying high-tier mobs to increase world difficulty. Check out the <a href="https://www.curseforge.com/minecraft/mc-mods/skarrier-mobs" target="_blank" rel="noopener noreferrer">Skarrier Mobs Mod Page</a>.</li>
+        <li><strong>Pillager Caravans:</strong> Adds traveling pillager patrols and armed merchant caravans. Learn more on the <a href="https://www.curseforge.com/minecraft/mc-mods/pillager-caravans" target="_blank" rel="noopener noreferrer">Pillager Caravans Mod Page</a>.</li>
+      </ul>
+
+      <h4>Weapons/Gear</h4>
+      <p class="todo-note">Add weapons/gear mods here.</p>
+
+      <h4>Transportation</h4>
+      <ul>
+        <li><strong>Immersive Aircraft:</strong> Adds customizable rustic flying vehicles like biplanes, airships, and gyrocopters. See the <a href="https://www.curseforge.com/minecraft/mc-mods/immersive-aircraft" target="_blank" rel="noopener noreferrer">Immersive Aircraft Wiki</a>.</li>
+        <li><strong>Create: Steam &amp; Rails:</strong> Expands railway customization with new track styles, train parts, signals, and railway mechanics. Explore the <a href="https://create-steam-n-rails.fandom.com/wiki/Create:_Steam_%26_Rails_Wiki" target="_blank" rel="noopener noreferrer">Create: Steam &amp; Rails Wiki</a>.</li>
+        <li><strong>Small Ships:</strong> Adds functional sailing vessels like rowboats, sloops, and brigantines for ocean travel. Check out the <a href="https://www.curseforge.com/minecraft/mc-mods/small-ships" target="_blank" rel="noopener noreferrer">Small Ships Mod Page</a>.</li>
+        <li><strong>Trotting Wagons:</strong> Adds horse-drawn wagons for cargo transport and group travel. Check out the <a href="https://www.curseforge.com/minecraft/mc-mods/trotting-wagons" target="_blank" rel="noopener noreferrer">Trotting Wagons Mod Page</a>.</li>
+      </ul>
+
+      <h4>Decoration</h4>
+      <p class="todo-note">Add decoration mods here.</p>
+
+      <h4>Miscellaneous</h4>
+      <ul>
+        <li><strong>Bountiful:</strong> Introduces customizable bounty boards found in villages that offer quests, rewarding players with valuable loot upon completing tasks. Learn more on the <a href="https://www.curseforge.com/minecraft/mc-mods/bountiful" target="_blank" rel="noopener noreferrer">Bountiful Mod Page</a>.</li>
+        <li><strong>Diorama:</strong> Provides decorative diorama blocks and mini-dungeon displays for creative showcases and building. Check out the <a href="https://www.curseforge.com/minecraft/mc-mods/diorama" target="_blank" rel="noopener noreferrer">Diorama Mod Page</a>.</li>
+        <li><strong>Cinematic Interactions:</strong> Adds dynamic camera angles, smooth cutscene transitions, and cinematic perspectives during NPC dialogues or events. Read details on the <a href="https://www.curseforge.com/minecraft/mc-mods/cinematic-interactions" target="_blank" rel="noopener noreferrer">Cinematic Interactions Mod Page</a>.</li>
+        <li><strong>Field Guide:</strong> Introduces an in-game documentation book framework to track recipes, creatures, and mod guides seamlessly. Visit the <a href="https://www.curseforge.com/minecraft/mc-mods/field-guide" target="_blank" rel="noopener noreferrer">Field Guide Mod Page</a>.</li>
+        <li><strong>Sophisticated Backpacks:</strong> Adds wearable, upgradeable backpacks with customizable storage options, auto-feeding, sorting, and fluid storage capabilities. See the <a href="https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks" target="_blank" rel="noopener noreferrer">Sophisticated Backpacks Mod Page</a>.</li>
+        <li><strong>Serene Seasons:</strong> Implements a full seasonal cycle affecting crop growth, grass/foliage colors, weather patterns, and temperature across biomes. Read the <a href="https://www.curseforge.com/minecraft/mc-mods/serene-seasons" target="_blank" rel="noopener noreferrer">Serene Seasons Mod Page</a>.</li>
+        <li><strong>Villager Comfort Updated:</strong> Improves villager AI, schedules, and living conditions to make village life feel more active and organic. Details on the <a href="https://www.curseforge.com/minecraft/mc-mods/villager-comfort-updated" target="_blank" rel="noopener noreferrer">Villager Comfort Updated Mod Page</a>.</li>
+        <li><strong>Better Days:</strong> Adjusts daylight cycle mechanics and night-skipping rules to improve multiplayer sleep coordination and day/night pacing. Explore the <a href="https://www.curseforge.com/minecraft/mc-mods/betterdays" target="_blank" rel="noopener noreferrer">Better Days Mod Page</a>.</li>
+        <li><strong>Orabyx's Bounty Board:</strong> Adds specialized mercenary contracts, target hunts, and reward tiers for slaying rare monsters. Check out the <a href="https://www.curseforge.com/minecraft/mc-mods/orabyxs-bounty-board" target="_blank" rel="noopener noreferrer">Orabyx's Bounty Board Mod Page</a>.</li>
+        <li><strong>MmmMmmMmmMmm:</strong> Adds a target dummy block that displays exact damage numbers, DPS calculations, and status effect feedback. Learn more on the <a href="https://www.curseforge.com/minecraft/mc-mods/mmmmmmmmmmmm" target="_blank" rel="noopener noreferrer">MmmMmmMmmMmm Mod Page</a>.</li>
+        <li><strong>Thief:</strong> Introduces pickpocketing, stealth mechanics, and lockpicking tools for engaging in rogue-style play. See the <a href="https://www.curseforge.com/minecraft/mc-mods/thief" target="_blank" rel="noopener noreferrer">Thief Mod Page</a>.</li>
+        <li><strong>Wares:</strong> Adds custom trade agreements, delivery contracts, and merchant shipping mechanics for player commerce. Visit the <a href="https://www.curseforge.com/minecraft/mc-mods/wares" target="_blank" rel="noopener noreferrer">Wares Mod Page</a>.</li>
+      </ul>
+      <div class="section-ornament" aria-hidden="true">o</div>
     </section>
 
     <section id="gallery" class="panel">
@@ -62,6 +180,7 @@
           <figcaption>Caption for image two</figcaption>
         </figure>
       </div>
+      <div class="section-ornament" aria-hidden="true">o</div>
     </section>
 
     <section id="links" class="panel">
@@ -71,11 +190,15 @@
         <a class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Join Discord</a>
         <a class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Mod List</a>
       </div>
+      <p class="todo-note">Add the real links for the download, Discord, and mod list buttons above.</p>
+      <div class="section-ornament" aria-hidden="true">o</div>
     </section>
   </main>
 
   <footer class="site-footer">
     <p>Made with care for fellow travellers. <a href="#overview">Back to top</a></p>
   </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>

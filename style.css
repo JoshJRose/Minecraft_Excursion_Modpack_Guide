@@ -1,3 +1,27 @@
+@font-face {
+  font-family: "Spiky Chain";
+  src: url("fonts/Spiky Chain.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Minecraft Enchantment";
+  src: url("fonts/minecraft-enchantment.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aikakirja Ornaments 1";
+  src: url("fonts/Aikakirja1 MAC.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --parchment: #f3e6c4;
   --parchment-dark: #e2cf9f;
@@ -8,6 +32,9 @@
   --moss: #4f7a2e;
   --moss-dark: #36561f;
   --border: 4px;
+  --font-title: "Spiky Chain", Georgia, serif;
+  --font-glyph: "Minecraft Enchantment", serif;
+  --font-ornament: "Aikakirja Ornaments 1", serif;
 }
 
 * { box-sizing: border-box; border-radius: 0; }
@@ -33,6 +60,11 @@ h1, h2, h3 {
   text-transform: uppercase;
 }
 
+.site-header, main, .site-footer {
+  position: relative;
+  z-index: 1;
+}
+
 .site-header {
   text-align: center;
   padding: 2.5rem 1rem 1.5rem;
@@ -43,8 +75,26 @@ h1, h2, h3 {
 }
 .site-header h1 {
   margin: 0;
-  font-size: clamp(1.8rem, 6vw, 3rem);
+}
+.title-main {
+  display: block;
+  font-family: var(--font-title);
+  font-size: clamp(3rem, 13vw, 6.5rem);
+  font-weight: normal;
+  letter-spacing: .02em;
+  text-transform: none;
   text-shadow: 4px 4px 0 #000;
+}
+.title-sub {
+  display: block;
+  margin-top: .3rem;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  font-size: clamp(1rem, 3.5vw, 1.6rem);
+  color: var(--gold);
+  text-shadow: 2px 2px 0 #000;
 }
 .tagline { margin: .5rem 0 0; font-style: italic; color: var(--gold); }
 
@@ -86,6 +136,41 @@ main { max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
   padding-bottom: .4rem;
   border-bottom: var(--border) double var(--wood-light);
 }
+
+h4 {
+  margin: 1.5rem 0 .4rem;
+  font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+  font-style: italic;
+  font-weight: bold;
+  font-size: 1.05rem;
+  color: var(--moss-dark);
+}
+
+.todo-note {
+  margin: 1rem 0;
+  padding: .6rem 1rem;
+  font-family: "Courier New", Courier, monospace;
+  font-size: .95rem;
+  color: #5c1f1f;
+  background: repeating-linear-gradient(45deg, #fdf0b8, #fdf0b8 12px, #f6dc84 12px, #f6dc84 24px);
+  border: 3px dashed #a33;
+}
+.todo-note::before {
+  content: "\26A0 TODO: ";
+  font-weight: bold;
+}
+.todo-inline { color: #a33; font-style: italic; font-weight: normal; }
+
+.server-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  margin-bottom: 1rem;
+  padding: .75rem 1rem;
+  background: var(--parchment-dark);
+  border: 3px solid var(--wood-light);
+}
+.server-info p { margin: 0; }
 
 a { color: var(--moss-dark); }
 
@@ -142,3 +227,46 @@ pre code { padding: 0; }
   border-top: var(--border) solid var(--gold);
 }
 .site-footer a { color: var(--gold); }
+
+.section-ornament {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-family: var(--font-ornament);
+  font-size: 2.75rem;
+  line-height: 1;
+  color: var(--wood-light);
+  user-select: none;
+}
+
+/* Parallax floating enchantment glyphs */
+.glyph-field {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+.glyph-layer {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+}
+.glyph {
+  position: absolute;
+  font-family: var(--font-glyph);
+  color: var(--gold);
+  user-select: none;
+  animation-name: glyph-float;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+@keyframes glyph-float {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  25%  { transform: translate(var(--drift-x, 20px), -18px) rotate(8deg); }
+  50%  { transform: translate(0, -32px) rotate(-6deg); }
+  75%  { transform: translate(calc(var(--drift-x, 20px) * -1), -18px) rotate(6deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .glyph { animation: none; }
+}
