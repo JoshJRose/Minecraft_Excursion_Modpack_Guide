@@ -1,0 +1,144 @@
+:root {
+  --parchment: #f3e6c4;
+  --parchment-dark: #e2cf9f;
+  --wood: #4a3320;
+  --wood-light: #6b4a2e;
+  --ink: #2b1d10;
+  --gold: #c9a227;
+  --moss: #4f7a2e;
+  --moss-dark: #36561f;
+  --border: 4px;
+}
+
+* { box-sizing: border-box; border-radius: 0; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background-color: var(--wood);
+  background-image:
+    linear-gradient(45deg, rgba(0,0,0,.12) 25%, transparent 25%, transparent 75%, rgba(0,0,0,.12) 75%),
+    linear-gradient(45deg, rgba(0,0,0,.12) 25%, transparent 25%, transparent 75%, rgba(0,0,0,.12) 75%);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+h1, h2, h3 {
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.site-header {
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem;
+  color: var(--parchment);
+  border-bottom: var(--border) solid var(--gold);
+  background: var(--wood-light);
+  box-shadow: 0 6px 0 rgba(0,0,0,.4);
+}
+.site-header h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 6vw, 3rem);
+  text-shadow: 4px 4px 0 #000;
+}
+.tagline { margin: .5rem 0 0; font-style: italic; color: var(--gold); }
+
+.bookmarks {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem;
+  padding: .6rem;
+  background: #2b1d10;
+  border-bottom: var(--border) solid #000;
+}
+.bookmarks a {
+  padding: .3rem .9rem;
+  color: var(--parchment);
+  text-decoration: none;
+  font-family: "Courier New", Courier, monospace;
+  background: var(--wood-light);
+  border: 3px solid;
+  border-color: #8a6a47 #2b1d10 #2b1d10 #8a6a47;
+}
+.bookmarks a:hover, .bookmarks a:focus { background: var(--gold); color: var(--ink); }
+
+main { max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
+
+.panel {
+  scroll-margin-top: 4.5rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem 1.75rem;
+  background: var(--parchment);
+  border: var(--border) solid var(--ink);
+  box-shadow: inset 0 0 0 4px var(--parchment-dark), 8px 8px 0 rgba(0,0,0,.45);
+}
+.panel h2 {
+  margin-top: 0;
+  padding-bottom: .4rem;
+  border-bottom: var(--border) double var(--wood-light);
+}
+
+a { color: var(--moss-dark); }
+
+blockquote {
+  margin: 1rem 0;
+  padding: .5rem 1rem;
+  background: var(--parchment-dark);
+  border-left: 8px solid var(--gold);
+}
+pre, code { font-family: "Courier New", Courier, monospace; background: #2b1d10; color: var(--parchment); }
+code { padding: 0 .3rem; }
+pre { padding: 1rem; overflow-x: auto; border: 3px solid #000; }
+pre code { padding: 0; }
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+.image-frame {
+  margin: 0;
+  padding: .5rem;
+  background: var(--wood-light);
+  border: 4px solid;
+  border-color: #8a6a47 #2b1d10 #2b1d10 #8a6a47;
+}
+.image-frame img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.image-frame figcaption { margin-top: .4rem; text-align: center; color: var(--parchment); font-style: italic; }
+
+.button-row { display: flex; flex-wrap: wrap; gap: 1rem; }
+.btn {
+  display: inline-block;
+  padding: .6rem 1.4rem;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #fff;
+  text-shadow: 2px 2px 0 rgba(0,0,0,.6);
+  background: var(--moss);
+  border: 4px solid;
+  border-color: #7fb352 var(--moss-dark) var(--moss-dark) #7fb352;
+  outline: 3px solid #000;
+}
+.btn-secondary { background: var(--wood-light); border-color: #8a6a47 #2b1d10 #2b1d10 #8a6a47; }
+.btn:hover, .btn:focus { background: var(--gold); color: var(--ink); text-shadow: none; }
+.btn:active { border-color: var(--moss-dark) #7fb352 #7fb352 var(--moss-dark); }
+
+.site-footer {
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: var(--parchment);
+  background: #2b1d10;
+  border-top: var(--border) solid var(--gold);
+}
+.site-footer a { color: var(--gold); }
