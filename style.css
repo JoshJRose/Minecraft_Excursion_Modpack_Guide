@@ -22,6 +22,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Minecraft";
+  src: url("fonts/minecraft_font.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --parchment: #f3e6c4;
   --parchment-dark: #e2cf9f;
@@ -35,6 +43,7 @@
   --font-title: "Spiky Chain", Georgia, serif;
   --font-glyph: "Minecraft Enchantment", serif;
   --font-ornament: "Aikakirja Ornaments 1", serif;
+  --font-minecraft: "Minecraft", "Courier New", Courier, monospace;
 }
 
 * { box-sizing: border-box; border-radius: 0; }
@@ -53,9 +62,16 @@ body {
   background-position: 0 0, 16px 16px;
 }
 
-h1, h2, h3 {
+h1, h2 {
   font-family: "Courier New", Courier, monospace;
   font-weight: bold;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+h3 {
+  font-family: var(--font-minecraft);
+  font-weight: normal;
   letter-spacing: .04em;
   text-transform: uppercase;
 }
@@ -66,37 +82,97 @@ h1, h2, h3 {
 }
 
 .site-header {
+  position: relative;
+  overflow: hidden;
   text-align: center;
-  padding: 2.5rem 1rem 1.5rem;
+  padding: 3rem 1rem 1.75rem;
   color: var(--parchment);
   border-bottom: var(--border) solid var(--gold);
-  background: var(--wood-light);
+  background: radial-gradient(ellipse 140% 100% at 50% -20%, #3a2a66 0%, #201345 40%, #130b29 75%, #0c0720 100%);
   box-shadow: 0 6px 0 rgba(0,0,0,.4);
 }
+.header-stars {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+.header-stars .star {
+  position: absolute;
+  border-radius: 50%;
+  background: #fff;
+  animation-name: star-twinkle;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.header-stars .shooting-star {
+  position: absolute;
+  width: 90px;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.9) 70%, #fff 100%);
+  border-radius: 50%;
+  opacity: 0;
+  animation-name: shooting-star;
+  animation-timing-function: ease-in;
+  animation-iteration-count: infinite;
+  transform: rotate(18deg);
+}
+@keyframes star-twinkle {
+  0%, 100% { opacity: .25; transform: scale(.75); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+@keyframes shooting-star {
+  0% { opacity: 0; transform: translate(0, 0) rotate(18deg); }
+  2% { opacity: 1; }
+  12% { opacity: 0; transform: translate(220px, 110px) rotate(18deg); }
+  100% { opacity: 0; transform: translate(220px, 110px) rotate(18deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .header-stars .star, .header-stars .shooting-star { animation: none; opacity: .6; }
+}
+
 .site-header h1 {
+  position: relative;
+  z-index: 1;
   margin: 0;
 }
+.title-cluster {
+  position: relative;
+  display: inline-block;
+}
+.title-cluster .title-glyph {
+  position: absolute;
+  font-family: var(--font-glyph);
+  color: var(--gold);
+  text-shadow: 0 0 10px rgba(201,162,39,.8);
+  pointer-events: none;
+  z-index: 0;
+}
 .title-main {
+  position: relative;
+  z-index: 1;
   display: block;
   font-family: var(--font-title);
-  font-size: clamp(3rem, 13vw, 6.5rem);
+  font-size: clamp(3.5rem, 15vw, 13rem);
   font-weight: normal;
   letter-spacing: .02em;
-  text-transform: none;
+  text-transform: uppercase;
   text-shadow: 4px 4px 0 #000;
 }
 .title-sub {
+  position: relative;
+  z-index: 1;
   display: block;
   margin-top: .3rem;
-  font-family: "Courier New", Courier, monospace;
-  font-weight: bold;
+  font-family: var(--font-minecraft);
+  font-weight: normal;
   letter-spacing: .25em;
   text-transform: uppercase;
   font-size: clamp(1rem, 3.5vw, 1.6rem);
   color: var(--gold);
   text-shadow: 2px 2px 0 #000;
 }
-.tagline { margin: .5rem 0 0; font-style: italic; color: var(--gold); }
+.tagline { position: relative; z-index: 1; margin: .5rem 0 0; font-style: italic; color: var(--gold); }
 
 .bookmarks {
   position: sticky;
@@ -114,12 +190,20 @@ h1, h2, h3 {
   padding: .3rem .9rem;
   color: var(--parchment);
   text-decoration: none;
-  font-family: "Courier New", Courier, monospace;
+  font-family: var(--font-minecraft);
   background: var(--wood-light);
   border: 3px solid;
   border-color: #8a6a47 #2b1d10 #2b1d10 #8a6a47;
 }
 .bookmarks a:hover, .bookmarks a:focus { background: var(--gold); color: var(--ink); }
+.bookmarks a.btn-discord {
+  background: var(--gold);
+  color: var(--ink);
+}
+.bookmarks a.btn-discord:hover, .bookmarks a.btn-discord:focus {
+  background: var(--moss);
+  color: var(--parchment);
+}
 
 main { max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
 
@@ -138,13 +222,27 @@ main { max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
 }
 
 h4 {
-  margin: 1.5rem 0 .4rem;
-  font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif;
-  font-style: italic;
-  font-weight: bold;
-  font-size: 1.05rem;
+  margin: 0 0 .5rem;
+  font-family: var(--font-minecraft);
+  font-weight: normal;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  font-size: 1.1rem;
   color: var(--moss-dark);
 }
+
+.mod-block {
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  background: var(--parchment-dark);
+  border: 3px solid var(--wood-light);
+  box-shadow: 4px 4px 0 rgba(0,0,0,.25);
+}
+.mod-block p:last-child,
+.mod-block ul:last-child { margin-bottom: 0; }
+
+.mod-list li { margin-bottom: .75rem; }
+.mod-list li:last-child { margin-bottom: 0; }
 
 .todo-note {
   margin: 1rem 0;
@@ -232,7 +330,7 @@ pre code { padding: 0; }
   margin-top: 1.5rem;
   text-align: center;
   font-family: var(--font-ornament);
-  font-size: 2.75rem;
+  font-size: clamp(2.75rem, 7vw, 6rem);
   line-height: 1;
   color: var(--wood-light);
   user-select: none;
