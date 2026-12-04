@@ -243,11 +243,11 @@ main { max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
   scroll-margin-top: 4.5rem;
   margin-bottom: 2rem;
   padding: 1.5rem 1.75rem;
-  background-image: url("images/pixelart-paper.png");
-  background-size: pattern;
-  background-repeat: repeat;
-  background-blend-mode: multiply;
-  background: linear-gradient(135deg, var(--parchment-dark) 0%, var(--gold) 100%);
+  background-color: var(--parchment-dark);
+  background-image: url("images/pixelart-paper.png"), linear-gradient(135deg, var(--parchment-dark) 0%, var(--gold) 100%);
+  background-size: 240px 240px, cover;
+  background-repeat: repeat, no-repeat;
+  background-blend-mode: multiply, normal;
   border: var(--border) solid var(--ink);
   box-shadow: inset 0 0 0 4px var(--parchment-dark), 8px 8px 0 rgba(0,0,0,.45);
 }
