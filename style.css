@@ -76,7 +76,7 @@ html { overflow-x: hidden; }
 
 body {
   margin: 0;
-  font-family: var(--font-paragraph);
+  font-family: var(--font-minecraft);
   font-size: 1.1rem;
   line-height: 1.6;
   color: var(--ink);
@@ -123,7 +123,14 @@ h2, h3 {
   position: relative;
   overflow: hidden;
   text-align: center;
-  padding: 3rem 1rem 1.75rem;
+  height: 40vh;
+  min-height: 260px;
+  max-height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem 1rem;
   color: var(--gold);
   border-bottom: var(--border) solid var(--gold);
   background-image: url("images/4a0ca034f88dedc9fb49ea846476198a.gif");
@@ -194,11 +201,10 @@ h2, h3 {
   z-index: 1;
   display: block;
   font-family: var(--font-title);
-  font-size: clamp(5.5rem, 20vw, 10rem);
+  font-size: clamp(4rem, 12vw, 8rem);
   font-weight: normal;
-  letter-spacing: .4em;
+  letter-spacing: .1em;
   text-transform: none;
-  padding: 2em 2em;
   text-shadow: 4px 4px 0 #000;
 }
 .title-sub {
@@ -290,10 +296,16 @@ h4 {
 .mod-list li { margin-bottom: .75rem; }
 .mod-list li:last-child { margin-bottom: 0; }
 
+.prologue-copy {
+  font-family: var(--font-paragraph);
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  line-height: 1.45;
+}
+
 .todo-note {
   margin: 1rem 0;
   padding: .6rem 1rem;
-  font-family: "Courier New", Courier, monospace;
+  font-family: var(--font-minecraft);
   font-size: .95rem;
   color: #4a1030;
   background: repeating-linear-gradient(45deg, var(--jasmine), var(--jasmine) 12px, #ffcf4d 12px, #ffcf4d 24px);
@@ -324,7 +336,7 @@ blockquote {
   background: var(--parchment-dark);
   border-left: 8px solid var(--gold);
 }
-pre, code { font-family: "Courier New", Courier, monospace; background: var(--ink-void); color: var(--frosted-mint); }
+pre, code { font-family: var(--font-minecraft); background: var(--ink-void); color: var(--frosted-mint); }
 code { padding: 0 .3rem; }
 pre { padding: 1rem; overflow-x: auto; border: 3px solid #000; }
 pre code { padding: 0; }
@@ -348,7 +360,7 @@ pre code { padding: 0; }
 .btn {
   display: inline-block;
   padding: .6rem 1.4rem;
-  font-family: "Courier New", Courier, monospace;
+  font-family: var(--font-minecraft);
   font-weight: bold;
   text-transform: uppercase;
   text-decoration: none;
