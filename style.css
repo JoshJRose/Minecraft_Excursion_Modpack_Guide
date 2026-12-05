@@ -112,6 +112,13 @@ h2, h3 {
   font-weight: normal;
   letter-spacing: .04em;
   text-transform: uppercase;
+  color: var(--ink);
+}
+
+h4 { color: var(--ink); }
+
+p, li, blockquote {
+  color: var(--ink);
 }
 
 .site-header, main, .site-footer {
@@ -243,6 +250,9 @@ h2, h3 {
   border: 3px solid;
   border-color: var(--terracotta-clay) var(--ink-void) var(--ink-void) var(--terracotta-clay);
 }
+.bookmarks a:visited { color: var(--jasmine); }
+.bookmarks a:hover,
+.bookmarks a:focus { background: var(--gold); color: var(--ink); }
 .bookmarks a:hover, .bookmarks a:focus { background: var(--gold); color: var(--ink); }
 .bookmarks a.btn-donate {
   background: var(--gold);
@@ -298,8 +308,9 @@ h4 {
 
 .prologue-copy {
   font-family: var(--font-paragraph);
-  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  font-size: clamp(1.9rem, 3.5vw, 2.75rem);
   line-height: 1.45;
+  color: var(--ink);
 }
 
 .todo-note {
@@ -307,7 +318,7 @@ h4 {
   padding: .6rem 1rem;
   font-family: "Courier New", Courier, monospace;
   font-size: .95rem;
-  color: #4a1030;
+  color: var(--ink);
   background: repeating-linear-gradient(45deg, var(--jasmine), var(--jasmine) 12px, #ffcf4d 12px, #ffcf4d 24px);
   border: 3px dashed var(--dragonfruit);
 }
@@ -328,7 +339,19 @@ h4 {
 }
 .server-info p { margin: 0; }
 
-a { color: var(--moss-dark); }
+a,
+a:link {
+  color: var(--electric-royal-light);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+a:visited { color: var(--dragonfruit); }
+a:hover,
+a:focus-visible {
+  color: var(--frosted-mint);
+  text-decoration-thickness: 3px;
+}
 
 blockquote {
   margin: 1rem 0;
@@ -382,7 +405,8 @@ pre code { padding: 0; }
   background: var(--ink-void);
   border-top: var(--border) solid var(--gold);
 }
-.site-footer a { color: var(--gold); }
+.site-footer a { color: var(--frosted-mint); }
+.site-footer a:visited { color: var(--dragonfruit); }
 
 .section-ornament {
   margin: 2.5rem;
