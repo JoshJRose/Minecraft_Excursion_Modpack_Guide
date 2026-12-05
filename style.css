@@ -121,6 +121,10 @@ h3 {
   background:
     radial-gradient(circle at 50% 35%, rgba(253,57,158,.16) 0%, transparent 45%),
     radial-gradient(ellipse 140% 100% at 50% -20%, var(--electric-royal) 0%, #190b35 40%, #0b0616 75%, var(--ink-void) 100%);
+  background-image: url("images/4a0ca034f88dedc9fb49ea846476198a.gif"), linear-gradient(135deg, var(--parchment-dark) 0%, var(--gold) 100%);
+  background-size: 240px 240px, cover;
+  background-repeat: repeat, no-repeat;
+  background-blend-mode: multiply, normal;
   box-shadow: 0 6px 0 rgba(0,0,0,.4);
 }
 .header-stars {
@@ -185,10 +189,11 @@ h3 {
   z-index: 1;
   display: block;
   font-family: var(--font-title);
-  font-size: clamp(3.5rem, 14vw, 10rem);
+  font-size: clamp(5.5rem, 20vw, 10rem);
   font-weight: normal;
-  letter-spacing: .02em;
+  letter-spacing: .4em;
   text-transform: none;
+  padding: 2em 2em;
   text-shadow: 4px 4px 0 #000;
 }
 .title-sub {
@@ -270,7 +275,7 @@ h4 {
 .mod-block {
   margin: 1.25rem 0;
   padding: 1rem 1.25rem;
-  background: var(--parchment-dark);
+  background: var(--jasmine);
   border: 3px solid var(--wood-light);
   box-shadow: 4px 4px 0 rgba(0,0,0,.25);
 }
