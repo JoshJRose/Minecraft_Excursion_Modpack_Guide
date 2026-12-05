@@ -50,7 +50,7 @@
   --electric-royal: #3f00d3;
   /* Derived shades (not in the base swatch) needed for bevels/depth/contrast */
   --electric-royal-light: #3f86f1;
-  --ink-void: #0e0b1a;
+  --ink-void: #240e0f;
 
   --parchment: var(--ash-grey-2);
   --parchment-dark: var(--ash-grey);
@@ -59,7 +59,7 @@
   --ink: #241512;
   --gold: var(--jasmine);
   --moss: var(--electric-royal);
-  --moss-dark: #060c35;
+  --moss-dark: #1b0809;
   --border: 4px;
   --font-title: "The Night Skaper", Georgia, serif;
   --font-glyph: "Minecraft Enchantment", serif;
@@ -305,7 +305,7 @@ h4 {
 .todo-note {
   margin: 1rem 0;
   padding: .6rem 1rem;
-  font-family: var(--font-minecraft);
+  font-family: "Courier New", Courier, monospace;
   font-size: .95rem;
   color: #4a1030;
   background: repeating-linear-gradient(45deg, var(--jasmine), var(--jasmine) 12px, #ffcf4d 12px, #ffcf4d 24px);
@@ -336,7 +336,7 @@ blockquote {
   background: var(--parchment-dark);
   border-left: 8px solid var(--gold);
 }
-pre, code { font-family: var(--font-minecraft); background: var(--ink-void); color: var(--frosted-mint); }
+pre, code { font-family: "Courier New", Courier, monospace; background: var(--ink-void); color: var(--frosted-mint); }
 code { padding: 0 .3rem; }
 pre { padding: 1rem; overflow-x: auto; border: 3px solid #000; }
 pre code { padding: 0; }
@@ -360,7 +360,7 @@ pre code { padding: 0; }
 .btn {
   display: inline-block;
   padding: .6rem 1.4rem;
-  font-family: var(--font-minecraft);
+  font-family: "Courier New", Courier, monospace;
   font-weight: bold;
   text-transform: uppercase;
   text-decoration: none;
