@@ -250,7 +250,11 @@ p, li, blockquote {
   border: 3px solid;
   border-color: var(--terracotta-clay) var(--ink-void) var(--ink-void) var(--terracotta-clay);
 }
-.bookmarks a:visited { color: var(--jasmine); }
+.bookmarks a:link,
+.bookmarks a:visited {
+  color: var(--parchment);
+  text-decoration: none;
+}
 .bookmarks a:hover,
 .bookmarks a:focus { background: var(--gold); color: var(--ink); }
 .bookmarks a:hover, .bookmarks a:focus { background: var(--gold); color: var(--ink); }
