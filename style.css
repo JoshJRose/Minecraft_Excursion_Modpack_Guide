@@ -384,6 +384,23 @@ pre code { padding: 0; }
 .image-frame figcaption { margin-top: .4rem; text-align: center; color: var(--parchment); font-style: italic; }
 
 .button-row { display: flex; flex-wrap: wrap; gap: 1rem; }
+.keybind-download-row { justify-content: center; }
+.keybind-download-button {
+  padding: .3rem .9rem;
+  color: var(--parchment);
+  text-decoration: none;
+  font-family: var(--font-minecraft);
+  background: var(--wood-light);
+  border: 3px solid;
+  border-color: var(--terracotta-clay) var(--ink-void) var(--ink-void) var(--terracotta-clay);
+}
+.keybind-download-button:link,
+.keybind-download-button:visited { color: var(--parchment); }
+.keybind-download-button:hover,
+.keybind-download-button:focus { background: var(--gold); color: var(--ink); }
+.keybind-download-button:active {
+  border-color: var(--ink-void) var(--terracotta-clay) var(--terracotta-clay) var(--ink-void);
+}
 .btn {
   display: inline-block;
   padding: .6rem 1.4rem;
