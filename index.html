@@ -77,6 +77,15 @@
         <p>If you don't have curseforge or don't know what it is; this is the app you need to install the modpack. Download here: <a href="https://www.curseforge.com/download/app">CurseForge App</a></p>
         <p>This is a tutorial for installing the modpack using the CurseForge import code above. See the full guide here: <a href="https://support.curseforge.com/support/solutions/articles/9000197912-sharing-modpacks-custom-profiles#Importing-an-Exported-Modpack" target="_blank" rel="noopener noreferrer">Importing an Exported Modpack</a></p>
       </div>
+      <h3>CurseForge RAM and Java Settings</h3>
+      <p>Open <strong>CurseForge Settings</strong>, select <strong>Minecraft</strong>, and set <strong>Allocated Memory</strong> to over <strong>8 GB (8192 MB)</strong>. The modpack should have at least <strong>8096 MB</strong> allocated to run properly.</p>
+      <figure class="image-frame">
+        <img src="images/curseforge-java-settings.png" alt="CurseForge Minecraft Java settings showing allocated memory and additional arguments">
+        <figcaption>Configure allocated memory and additional JVM arguments in CurseForge.</figcaption>
+      </figure>
+      <p>In <strong>Default Additional Arguments</strong> lower on the same page, add:</p>
+      <pre><code>-XX:+UseZGC -XX:+ZGenerational</code></pre>
+      <p>These arguments help reduce lag from Distant Horizons.</p>
       <h3>Custom Modpack Addons</h3>
       <p>These custom mods cannot be added through CurseForge because they are unpublished and were built specifically for this modpack. Download all three files and add them to the modpack's <strong>/mods</strong> folder. In CurseForge, open the modpack menu with the three dots and select <strong>Open Folder</strong>, then place all three JAR files inside the <strong>mods</strong> folder.</p>
       <p class="button-row keybind-download-row">
@@ -84,7 +93,6 @@
         <a class="keybind-download-button" href="downloads/pillager-faction-addon-1.0.0.jar" download="pillager-faction-addon-1.0.0.jar">Download Pillager Faction Addon</a>
         <a class="keybind-download-button" href="downloads/immersive_aircraft-1.5.0+1.20.1-forge.jar" download="immersive_aircraft-1.5.0+1.20.1-forge.jar">Download Immersive Aircraft</a>
       </p>
-      <blockquote>Server-side mods are still being trimmed down to make the pack lighter &mdash; expect this world to be temporary until mid December, this way we have some time to figure out bugs before starting on a fresh, permanent world.</blockquote>
       <p>Also don't worry about donating to the server unless you want to, then you know who to talk to.</p>
       <div class="section-ornament" aria-hidden="true">&#x10D;</div>
     </section>
@@ -118,6 +126,8 @@
       <p class="">We're using the Diorama mod for the default map, press "m" to open it so you don't get lost or lose your friends.  Read more here: <a href="https://www.curseforge.com/minecraft/mc-mods/diorama" target="_blank" rel="noopener noreferrer">Diorama Mod Page</a>.</p>
       <h3>Field Guide</h3>
       <p class="">Make a Spyglass. You will be able to scan all flora and fauna to keep sharable detailed notes and learn a little more about the world around you.</p>
+      <h3>Pillagers are at War</h3>
+      <p class="">You will encounter many pillagers in the overworld as for the past century they have broken ties with their original villages to create their own faction.  Use the Villager Recruits faction claim map by clicking "Shift+M" to see Pillager-controlled territories.  As long as these territories remain in their control, patrols of pillager forces will roam the areas nearby.  You must hire Villager Recruits and create your own faction in order to capture these territories and free the lands.  Their numbers are plenty, so defend your bases and fellow villages.</p>
       <div class="section-ornament" aria-hidden="true">&lt;</div>
     </section>
 
